@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PerfLens — Bundle Audit Dashboard</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <span class="site-logo">PerfLens</span>
+      <span class="site-tagline">Frontend performance budget auditor</span>
+      <div id="dropzone" class="dropzone">Drop perflens-report.json to load real data</div>
+    </header>
+
+    <main class="main">
+      <div class="result-row">
+        <span id="status" class="status">...</span>
+        <span id="summary" class="summary-text"></span>
+        <span id="generated" class="generated-time"></span>
+      </div>
+
+      <section class="section">
+        <h2 class="section-title">Bundle Composition</h2>
+        <p class="section-sub">Treemap by gzip size. Red = over 150KB budget. Hover for details.</p>
+        <div id="treemap" class="chart-area"></div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Per-chunk Size (gzip)</h2>
+        <div id="bars" class="chart-area"></div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Lazy-load Suggestions</h2>
+        <div id="suggestions"></div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

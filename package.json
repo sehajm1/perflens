@@ -1,0 +1,31 @@
+{
+  "name": "perflens",
+  "version": "0.1.0",
+  "description": "Frontend performance budget auditor — bundle analysis, lazy-load suggestions, browser compat checks",
+  "type": "module",
+  "bin": {
+    "perflens": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.node.json && vite build",
+    "build:cli": "tsc -p tsconfig.node.json",
+    "preview": "vite preview",
+    "analyze": "node --experimental-strip-types src/cli/index.ts"
+  },
+  "keywords": ["performance", "bundle", "frontend", "audit", "budget"],
+  "license": "MIT",
+  "files": ["dist"],
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^25.9.3",
+    "d3": "^7.9.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "ora": "^9.4.0"
+  }
+}
